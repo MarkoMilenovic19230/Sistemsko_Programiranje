@@ -44,12 +44,25 @@ namespace MetMuseumMultithreadServer
         // port servera
         private const int Port = 8080;
 
+        // tajmer za periodično pražnjenje keša
+        private static Timer kesTimer;
+
         // pokretanje servera
         public static void Pokreni()
         {
             slusalac = new TcpListener(IPAddress.Any, Port);
             slusalac.Start();
             Loguj($"Server je startovan na portu {Port}");
+
+            // pokretanje tajmera za pražnjenje keša na svakih 60 sekundi
+            kesTimer = new Timer(_ =>
+            {
+                lock (KesMemorija)
+                {
+                    KesMemorija.Clear();
+                    Loguj("Automatsko čišćenje keša.");
+                }
+            }, null, TimeSpan.FromSeconds(60), TimeSpan.FromSeconds(60));
 
             while (true)
             {
