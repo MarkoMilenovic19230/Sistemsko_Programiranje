@@ -1,0 +1,49 @@
+2025-09-11 19:08:22.316 +02:00 [INF] Start aplikacije | type=viewed period=7 max=null parallel=4 vader=false
+2025-09-11 19:08:23.700 +02:00 [INF] Slanje zahteva NYT: svc/mostpopular/v2/viewed/7.json?api-key=YsZ0B7n1NONwvu2EO3vWKYI9wj1e8jtG
+2025-09-11 19:08:24.890 +02:00 [INF] Primljen status: "OK"
+2025-09-11 19:08:24.940 +02:00 [INF] Primljen članak: How a Top Secret SEAL Team 6 Mission Into North Korea Fell Apart
+2025-09-11 19:08:24.942 +02:00 [INF] Primljen članak: Videos of Charlie Kirk’s Shooting Spread Rapidly on Social Media
+2025-09-11 19:08:24.943 +02:00 [INF] Primljen članak: Your Zodiac Sign Is 2,000 Years Out of Date
+2025-09-11 19:08:24.944 +02:00 [INF] Primljen članak: House Panel Releases Drawing for Epstein Apparently Signed by Trump
+2025-09-11 19:08:24.945 +02:00 [INF] Primljen članak: How JPMorgan Enabled the Crimes of Jeffrey Epstein
+2025-09-11 19:08:24.946 +02:00 [INF] Primljen članak: ‘Unrestrained’ Chinese Cyberattackers May Have Stolen Data From Almost Every American
+2025-09-11 19:08:24.947 +02:00 [INF] Primljen članak: NATO Says It Scrambled Fighter Jets to Shoot Down Russian Drones Over Poland
+2025-09-11 19:08:24.947 +02:00 [INF] Primljen članak: The Restaurant List 2025
+2025-09-11 19:08:24.948 +02:00 [INF] Primljen članak: A Small but Telling Moment in Kennedy’s Hearing
+2025-09-11 19:08:24.949 +02:00 [INF] Primljen članak: Why I Am Not a Liberal
+2025-09-11 19:08:24.950 +02:00 [INF] Primljen članak: At the White House, Trump’s Grief and Shock Turn to Rage Over Charlie Kirk
+2025-09-11 19:08:24.950 +02:00 [INF] Analiziran: How a Top Secret SEAL Team 6 Mission Into North Korea Fell Apart | score=0.6763381958007812 pos=true
+2025-09-11 19:08:24.951 +02:00 [INF] Primljen članak: Trump Is Met With Mostly Boos at U.S. Open as Security Delays a Match
+2025-09-11 19:08:24.955 +02:00 [INF] Primljen članak: In Epstein’s ‘Birthday Book,’ a Celebration of His Lecherous Exploits
+2025-09-11 19:08:24.956 +02:00 [INF] Primljen članak: The Clue to Unlocking Parkinson’s May Be All Around Us
+2025-09-11 19:08:24.956 +02:00 [INF] Analiziran: Videos of Charlie Kirk’s Shooting Spread Rapidly on Social Media | score=0.42355552315711975 pos=false
+2025-09-11 19:08:24.956 +02:00 [INF] Primljen članak: South Koreans Are Swept Up in Immigration Raid at Hyundai Plant in Georgia
+2025-09-11 19:08:24.958 +02:00 [INF] Analiziran: Your Zodiac Sign Is 2,000 Years Out of Date | score=0.4828433692455292 pos=false
+2025-09-11 19:08:24.958 +02:00 [INF] Primljen članak: Stop Acting Like This Is Normal
+2025-09-11 19:08:24.960 +02:00 [INF] Analiziran: House Panel Releases Drawing for Epstein Apparently Signed by Trump | score=0.4845947027206421 pos=false
+2025-09-11 19:08:24.961 +02:00 [INF] Primljen članak: Boat Suspected of Smuggling Drugs Is Said to Have Turned Before U.S. Attacked It
+2025-09-11 19:08:24.962 +02:00 [INF] Analiziran: How JPMorgan Enabled the Crimes of Jeffrey Epstein | score=0.38830122351646423 pos=false
+2025-09-11 19:08:24.963 +02:00 [INF] Primljen članak: Trump Says Having ‘a Little Fight With the Wife’ Should Not Count as a Crime
+2025-09-11 19:08:24.969 +02:00 [INF] Analiziran: ‘Unrestrained’ Chinese Cyberattackers May Have Stolen Data From Almost Every American | score=0.5969009399414062 pos=true
+2025-09-11 19:08:24.971 +02:00 [INF] Primljen članak: West Point Alumni Group Cancels Award Honoring Tom Hanks
+2025-09-11 19:08:24.973 +02:00 [INF] Analiziran: NATO Says It Scrambled Fighter Jets to Shoot Down Russian Drones Over Poland | score=0.5176471471786499 pos=true
+2025-09-11 19:08:24.974 +02:00 [INF] Primljen članak: Shooting Suspect Is Dead After Attack at Colorado High School, Authorities Say
+2025-09-11 19:08:24.976 +02:00 [INF] Analiziran: The Restaurant List 2025 | score=0.763107419013977 pos=true
+2025-09-11 19:08:24.979 +02:00 [INF] Analiziran: A Small but Telling Moment in Kennedy’s Hearing | score=0.6390711665153503 pos=true
+2025-09-11 19:08:24.983 +02:00 [INF] Analiziran: Why I Am Not a Liberal | score=0.7151513695716858 pos=true
+2025-09-11 19:08:24.985 +02:00 [INF] Analiziran: At the White House, Trump’s Grief and Shock Turn to Rage Over Charlie Kirk | score=0.5715619325637817 pos=true
+2025-09-11 19:08:24.987 +02:00 [INF] Analiziran: Trump Is Met With Mostly Boos at U.S. Open as Security Delays a Match | score=0.6789897084236145 pos=true
+2025-09-11 19:08:24.989 +02:00 [INF] Analiziran: In Epstein’s ‘Birthday Book,’ a Celebration of His Lecherous Exploits | score=0.5249091386795044 pos=true
+2025-09-11 19:08:24.991 +02:00 [INF] Analiziran: The Clue to Unlocking Parkinson’s May Be All Around Us | score=0.40569135546684265 pos=false
+2025-09-11 19:08:24.993 +02:00 [INF] Analiziran: South Koreans Are Swept Up in Immigration Raid at Hyundai Plant in Georgia | score=0.7349681854248047 pos=true
+2025-09-11 19:08:24.998 +02:00 [INF] Analiziran: Stop Acting Like This Is Normal | score=0.4992736876010895 pos=false
+2025-09-11 19:08:24.999 +02:00 [INF] Analiziran: Boat Suspected of Smuggling Drugs Is Said to Have Turned Before U.S. Attacked It | score=0.4458761215209961 pos=false
+2025-09-11 19:08:25.002 +02:00 [INF] Analiziran: Trump Says Having ‘a Little Fight With the Wife’ Should Not Count as a Crime | score=0.5001508593559265 pos=true
+2025-09-11 19:08:25.005 +02:00 [INF] Analiziran: West Point Alumni Group Cancels Award Honoring Tom Hanks | score=0.4700905978679657 pos=false
+2025-09-11 19:08:25.007 +02:00 [INF] Analiziran: Shooting Suspect Is Dead After Attack at Colorado High School, Authorities Say | score=0.49414318799972534 pos=false
+2025-09-11 19:08:25.018 +02:00 [INF] 
+UKUPNO: 20
+POZITIVNI: 11
+NEGATIVNI: 9
+PROSEČAN SCORE: 0.5506582915782928
+

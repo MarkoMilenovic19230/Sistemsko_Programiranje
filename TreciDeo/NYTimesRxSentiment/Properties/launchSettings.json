@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "NYTimesRxSentiment": {
+      "commandName": "Project",
+      "commandLineArgs": "-p 7 -t viewed --server"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+D:\PrviDeo\PrviDeo\bin\Debug\net8.0\PrviDeo.exe
+D:\PrviDeo\PrviDeo\bin\Debug\net8.0\PrviDeo.deps.json
+D:\PrviDeo\PrviDeo\bin\Debug\net8.0\PrviDeo.runtimeconfig.json
+D:\PrviDeo\PrviDeo\bin\Debug\net8.0\PrviDeo.dll
+D:\PrviDeo\PrviDeo\bin\Debug\net8.0\PrviDeo.pdb
+D:\PrviDeo\PrviDeo\obj\Debug\net8.0\PrviDeo.GeneratedMSBuildEditorConfig.editorconfig
+D:\PrviDeo\PrviDeo\obj\Debug\net8.0\PrviDeo.AssemblyInfoInputs.cache
+D:\PrviDeo\PrviDeo\obj\Debug\net8.0\PrviDeo.AssemblyInfo.cs
+D:\PrviDeo\PrviDeo\obj\Debug\net8.0\PrviDeo.csproj.CoreCompileInputs.cache
+D:\PrviDeo\PrviDeo\obj\Debug\net8.0\PrviDeo.dll
+D:\PrviDeo\PrviDeo\obj\Debug\net8.0\refint\PrviDeo.dll
+D:\PrviDeo\PrviDeo\obj\Debug\net8.0\PrviDeo.pdb
+D:\PrviDeo\PrviDeo\obj\Debug\net8.0\PrviDeo.genruntimeconfig.cache
+D:\PrviDeo\PrviDeo\obj\Debug\net8.0\ref\PrviDeo.dll

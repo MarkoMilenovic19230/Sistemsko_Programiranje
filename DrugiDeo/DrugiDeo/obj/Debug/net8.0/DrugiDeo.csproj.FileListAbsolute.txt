@@ -1,0 +1,14 @@
+D:\DrugiDeo\DrugiDeo\bin\Debug\net8.0\DrugiDeo.exe
+D:\DrugiDeo\DrugiDeo\bin\Debug\net8.0\DrugiDeo.deps.json
+D:\DrugiDeo\DrugiDeo\bin\Debug\net8.0\DrugiDeo.runtimeconfig.json
+D:\DrugiDeo\DrugiDeo\bin\Debug\net8.0\DrugiDeo.dll
+D:\DrugiDeo\DrugiDeo\bin\Debug\net8.0\DrugiDeo.pdb
+D:\DrugiDeo\DrugiDeo\obj\Debug\net8.0\DrugiDeo.GeneratedMSBuildEditorConfig.editorconfig
+D:\DrugiDeo\DrugiDeo\obj\Debug\net8.0\DrugiDeo.AssemblyInfoInputs.cache
+D:\DrugiDeo\DrugiDeo\obj\Debug\net8.0\DrugiDeo.AssemblyInfo.cs
+D:\DrugiDeo\DrugiDeo\obj\Debug\net8.0\DrugiDeo.csproj.CoreCompileInputs.cache
+D:\DrugiDeo\DrugiDeo\obj\Debug\net8.0\DrugiDeo.dll
+D:\DrugiDeo\DrugiDeo\obj\Debug\net8.0\refint\DrugiDeo.dll
+D:\DrugiDeo\DrugiDeo\obj\Debug\net8.0\DrugiDeo.pdb
+D:\DrugiDeo\DrugiDeo\obj\Debug\net8.0\DrugiDeo.genruntimeconfig.cache
+D:\DrugiDeo\DrugiDeo\obj\Debug\net8.0\ref\DrugiDeo.dll

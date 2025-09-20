@@ -1,0 +1,210 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NYTimesRxSentiment\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Services\\NytApiService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NYTimesRxSentiment\\Services\\NytApiService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Services\\MlNetSentimentService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NYTimesRxSentiment\\Services\\MlNetSentimentService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Services\\ISentimentService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NYTimesRxSentiment\\Services\\ISentimentService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Server\\SimpleHttpServer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NYTimesRxSentiment\\Server\\SimpleHttpServer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Models\\Article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NYTimesRxSentiment\\Models\\Article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NYTimesRxSentiment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\NYTimesRxSentiment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NYTimesRxSentiment\\NYTimesRxSentiment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NYTimesRxSentiment\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\obj\\project.nuget.cache||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NYTimesRxSentiment\\obj\\project.nuget.cache||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Models\\NytResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NYTimesRxSentiment\\Models\\NytResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MlNetSentimentService.cs",
+              "DocumentMoniker": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Services\\MlNetSentimentService.cs",
+              "RelativeDocumentMoniker": "NYTimesRxSentiment\\Services\\MlNetSentimentService.cs",
+              "ToolTip": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Services\\MlNetSentimentService.cs",
+              "RelativeToolTip": "NYTimesRxSentiment\\Services\\MlNetSentimentService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T19:18:25.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NytApiService.cs",
+              "DocumentMoniker": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Services\\NytApiService.cs",
+              "RelativeDocumentMoniker": "NYTimesRxSentiment\\Services\\NytApiService.cs",
+              "ToolTip": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Services\\NytApiService.cs",
+              "RelativeToolTip": "NYTimesRxSentiment\\Services\\NytApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T17:08:46.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\appsettings.json",
+              "RelativeDocumentMoniker": "NYTimesRxSentiment\\appsettings.json",
+              "ToolTip": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\appsettings.json",
+              "RelativeToolTip": "NYTimesRxSentiment\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-20T13:18:58.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Program.cs",
+              "RelativeDocumentMoniker": "NYTimesRxSentiment\\Program.cs",
+              "ToolTip": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Program.cs",
+              "RelativeToolTip": "NYTimesRxSentiment\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T17:02:36.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SimpleHttpServer.cs",
+              "DocumentMoniker": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Server\\SimpleHttpServer.cs",
+              "RelativeDocumentMoniker": "NYTimesRxSentiment\\Server\\SimpleHttpServer.cs",
+              "ToolTip": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Server\\SimpleHttpServer.cs",
+              "RelativeToolTip": "NYTimesRxSentiment\\Server\\SimpleHttpServer.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAB4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T19:18:22.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ISentimentService.cs",
+              "DocumentMoniker": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Services\\ISentimentService.cs",
+              "RelativeDocumentMoniker": "NYTimesRxSentiment\\Services\\ISentimentService.cs",
+              "ToolTip": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Services\\ISentimentService.cs",
+              "RelativeToolTip": "NYTimesRxSentiment\\Services\\ISentimentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T19:18:24.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Article.cs",
+              "DocumentMoniker": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Models\\Article.cs",
+              "RelativeDocumentMoniker": "NYTimesRxSentiment\\Models\\Article.cs",
+              "ToolTip": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Models\\Article.cs",
+              "RelativeToolTip": "NYTimesRxSentiment\\Models\\Article.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T19:18:20.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NYTimesRxSentiment.csproj",
+              "DocumentMoniker": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\NYTimesRxSentiment.csproj",
+              "RelativeDocumentMoniker": "NYTimesRxSentiment\\NYTimesRxSentiment.csproj",
+              "ToolTip": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\NYTimesRxSentiment.csproj",
+              "RelativeToolTip": "NYTimesRxSentiment\\NYTimesRxSentiment.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-20T12:43:56.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "NYTimesRxSentiment\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Properties\\launchSettings.json",
+              "RelativeToolTip": "NYTimesRxSentiment\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-20T13:46:30.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "project.nuget.cache",
+              "DocumentMoniker": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\obj\\project.nuget.cache",
+              "RelativeDocumentMoniker": "NYTimesRxSentiment\\obj\\project.nuget.cache",
+              "ToolTip": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\obj\\project.nuget.cache",
+              "RelativeToolTip": "NYTimesRxSentiment\\obj\\project.nuget.cache",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002368|",
+              "WhenOpened": "2025-09-20T13:15:33.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NytResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Models\\NytResponse.cs",
+              "RelativeDocumentMoniker": "NYTimesRxSentiment\\Models\\NytResponse.cs",
+              "ToolTip": "C:\\Users\\Marko\\Desktop\\SysProgProject3\\NYTimesRxSentiment\\Models\\NytResponse.cs",
+              "RelativeToolTip": "NYTimesRxSentiment\\Models\\NytResponse.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:55:53.978Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
